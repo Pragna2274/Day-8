@@ -33,7 +33,7 @@ export default function Categories() {
               <img
                 src={cat.image}
                 alt={cat.name}
-                className="h-24 w-24 object-contain"
+                className="h-24.5 w-24 object-contain"
               />
             </div>
             <p className="mt-3 text-sm">{cat.name}</p>

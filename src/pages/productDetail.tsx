@@ -1,6 +1,7 @@
 import { useParams } from "react-router-dom"
 import { useEffect, useState } from "react"
 import { getProduct } from "../services/productService"
+import BackButton from "../components/common/BackButton"
 
 export default function ProductDetail() {
   const { id } = useParams()
@@ -14,6 +15,7 @@ export default function ProductDetail() {
 
   return (
     <div className="mx-auto max-w-5xl p-10 flex gap-10">
+      <BackButton />
       <img src={product.image} className="h-80 object-contain" />
       <div>
         <h1 className="text-2xl font-bold">{product.title}</h1>
