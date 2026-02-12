@@ -1,10 +1,10 @@
 import { Routes, Route } from "react-router-dom"
 import Home from "../pages/Home"
-import ProductDetail from "../pages/productDetail"
-import Cart from "../pages/cart"
+import ProductDetail from "../pages/ProductDetail"
+import Cart from "../pages/Cart"
 import Login from "../pages/Login"
-import Checkout from "../pages/checkout"
-import Wishlist from "../pages/wishlist"
+import Checkout from "../pages/Checkout"
+import Wishlist from "../pages/Wishlist"
 import OrderConfirmation from "../pages/OrderConfirmation"
 import OrderHistory from "../pages/OrderHistory"
 import ProtectedRoute from "./ProtectedRoute"
@@ -57,7 +57,6 @@ export default function AppRoutes() {
     </ProtectedRoute>
   }
 />
-
     </Routes>
     
   )
